@@ -44,8 +44,3 @@ Student-CRUD-App/
 ## Data Storage
 This application uses browser LocalStorage to save student records. Data remains available in the same browser and website origin after refreshing the page.
 
-## Live Demo
-Add your GitHub Pages link here.
-
-## Author
-Created as a practice project to learn HTML, CSS, JavaScript, and CRUD operations.
